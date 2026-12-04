@@ -69,7 +69,7 @@ University: BRAC University	(all members)
 1. Maliha Ferdaws        (leader)
 2. Arnab Saha            (member)
 3. Rasmiya Rahman Toni   (member)
-4.  Maliyat Binte Marouf (member)
+4. Maliyat Binte Marouf (member)
 
 
 # License
