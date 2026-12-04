@@ -62,10 +62,10 @@ No external AI APIs, libraries or frameworks are used in this prototype.
 Name:  Cheledhora
 University: BRAC University	(all members)
 Name                  Role
-Maliha Ferdaws        leader
-Maliyat Binte Marouf  member
-Rasmiya Rahman Toni   member
-Arnab Saha            member
+1. Maliha Ferdaws        leader
+2. Maliyat Binte Marouf  member
+3. Rasmiya Rahman Toni   member
+4. Arnab Saha            member
 
 
 # License
