@@ -3,7 +3,7 @@ AI assisted Maternal and Newborn Health Optimizer
 Built for Aethermind 2026 – The National Innovation Challenge (BRAC University Computer Club).
 Category: Medical & Healthcare
 SDG alignment: Target 3
-Live prototype: 
+Live prototype: []
 
 # What this is?
 Pregnancy and early-childhood health data in Bangladesh is scattered across clinics, labs and paper. A mother's record and her baby's record are rarely connected, and test reports are hard for families to understand.
@@ -38,7 +38,9 @@ Use the বাং / EN toggle to switch language.
 
 Runs locally.
 git clone [https://github.com/mmaliyatmarouf/jononi-care.git]
+
 cd [jononi-care]
+
 open index.html in a browser
 
 # Files: 
@@ -60,8 +62,10 @@ No external AI APIs, libraries or frameworks are used in this prototype.
 
 # Team
 Name:  Cheledhora
+
 University: BRAC University	(all members)
-Name                  Role
+
+Name                     Role
 1. Maliha Ferdaws        leader
 2. Maliyat Binte Marouf  member
 3. Rasmiya Rahman Toni   member
