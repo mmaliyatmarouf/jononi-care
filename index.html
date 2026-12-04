@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>জননী Care – মা ও নবজাতকের স্বাস্থ্যসেবা</title>
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="cur" id="cur"></div>
+<div class="app p">
+<header class="top"><img class="logo" src="logo.png" alt="জননী Care"><div class="row"><div class="seg" id="role"><button data-r="p" class="on">মা</button><button data-r="c">চিকিৎসক</button></div><div class="seg langs"><button data-l="bn" class="on">বাং</button><button data-l="en">EN</button></div></div></header>
+<main>
+
+<section id="home" class="view on">
+  <div class="hero">
+    <svg class="ring" viewBox="0 0 80 80"><circle cx="40" cy="40" r="34" fill="none" stroke="#ffffff2e" stroke-width="8"/><circle cx="40" cy="40" r="34" fill="none" stroke="#F7C8D3" stroke-width="8" stroke-linecap="round" stroke-dasharray="213.6" stroke-dashoffset="64" transform="rotate(-90 40 40)"/><text x="40" y="47" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">২৮</text></svg>
+    <div><p class="hk">শুভ সকাল, রুমানা</p><b>২৮তম সপ্তাহ</b><p class="hs">প্রসবের সম্ভাব্য তারিখ ২৭ ফেব্রুয়ারি</p></div>
+  </div>
+  <div class="tiles">
+    <button class="tile" data-go="chat"><i data-ic="chat"></i><h3>AI সহকারী</h3><p class="mut">বাংলায় প্রশ্ন করুন</p></button>
+    <button class="tile" id="trep"><i data-ic="scan"></i><h3>রিপোর্ট বুঝুন</h3><p class="mut">আপলোড করে সহজ বাংলায়</p></button>
+    <button class="tile" data-go="docs"><i data-ic="cross"></i><h3>ডাক্তার</h3><p class="mut">ভিডিও পরামর্শ</p></button>
+    <button class="tile" data-go="well"><i data-ic="heart"></i><h3>মানসিক সুস্থতা</h3><p class="mut">প্রসব-পরবর্তী সহায়তা</p></button>
+  </div>
+  <div class="card row sp"><div class="row"><div class="pair"><span class="b"></span><span class="s"></span></div><div><h3>মা ও শিশুর রেকর্ড</h3><p class="mut">রুমানা ও আরিয়ান</p></div></div><button class="btn alt" data-go="rec">খুলুন</button></div>
+  <div class="card"><h3>আজকের রিমাইন্ডার</h3>
+    <div class="row sp rm"><span>আয়রন ও ক্যালসিয়াম খান</span><span class="mut">সকাল ৯টা</span></div>
+    <div class="row sp rm"><span>চেকআপ – ডা. ফারজানা</span><span class="mut">বৃহস্পতিবার</span></div>
+    <div class="row sp rm"><span>টিটি ভ্যাকসিন</span><span class="mut">৩ দিন পর</span></div>
+    <div class="row sp rm"><span>আরিয়ান – এমআর ডোজ ২</span><span class="mut">১ মাস পর</span></div>
+  </div>
+  <div class="card warn row sp"><h3>জরুরি সাহায্য</h3><button class="btn sos" data-go="sos">শুরু করুন</button></div>
+  <div class="card row sp"><div><h3>পরিবারের সদস্য</h3><p class="mut">শুধু রিমাইন্ডার দেখতে পারবেন, রিপোর্ট নয়</p></div><button class="btn alt" id="fam">যোগ করুন</button></div>
+</section>
+
+<section id="chat" class="view">
+  <h2>AI সহকারী</h2>
+  <div class="chat" id="msgs"><div class="msg">আসসালামু আলাইকুম রুমানা! আমি জননী। গর্ভাবস্থা নিয়ে যেকোনো প্রশ্ন বাংলা, ইংরেজি বা Banglish-এ করুন।</div></div>
+  <div class="chips" id="sugg"><button class="chip">কী খাবার খাব?</button><button class="chip">পেঁপে খাওয়া যাবে?</button><button class="chip">pani vengese</button><button class="chip">পিঠে ব্যথা হচ্ছে</button></div>
+  <div class="send"><button class="btn alt ib" id="mic" aria-label="ভয়েস"><i data-ic="mic"></i></button><input id="q" placeholder="আপনার প্রশ্ন লিখুন…"><button class="btn" id="send">পাঠান</button></div>
+</section>
+
+<section id="docs" class="view"><h2>ডাক্তার</h2><div id="doclist"></div></section>
+
+<section id="sos" class="view">
+  <h2>জরুরি সাহায্য</h2>
+  <button class="sosbig" id="sosbtn">SOS</button>
+  <div class="chips c3"><button class="chip" data-k="পানি ভাঙা">পানি ভাঙা</button><button class="chip" data-k="রক্তপাত">রক্তপাত</button><button class="chip" data-k="তীব্র পেটব্যথা">তীব্র পেটব্যথা</button></div>
+  <div class="card" id="sosout" style="display:none"></div>
+  <div id="nearby"></div>
+  <div class="card"><h3>GPS কাজ না করলে</h3><div class="row" style="margin-top:10px"><a class="btn" href="tel:999">৯৯৯</a><button class="btn alt" id="hosp">হাসপাতালে ফোন</button></div></div>
+  <div class="card" id="eprof"></div>
+</section>
+
+<section id="rec" class="view">
+  <h2>স্বাস্থ্য রেকর্ড</h2>
+  <div class="pids" id="idsw"></div><div id="idcard"></div><div id="recbody"></div>
+  <h3 class="sh">সংযুক্ত প্রতিষ্ঠান</h3><div class="card" id="prov"></div>
+  <button class="btn go" id="mkqr"><i data-ic="shield"></i>ডাক্তারের জন্য QR</button>
+  <div class="card" id="qrbox" style="display:none;margin-top:12px"><h3>সাময়িক QR কোড</h3><div id="qrsvg"></div>
+    <p class="mut" style="text-align:center">২৪ ঘণ্টা পর মেয়াদ শেষ · স্ক্যানের পর আপনার অনুমতি লাগবে</p>
+    <button class="btn alt" id="rev" style="display:flex;margin:10px auto 0">অ্যাক্সেস বাতিল করুন</button></div>
+  <div class="card" style="margin-top:12px"><h3>কে দেখেছে</h3><p class="mut" style="margin-top:6px">ডা. ফারজানা আহমেদ – আজ সকাল ১০:১৫</p><p class="mut">ল্যাব: সিটি ডায়াগনস্টিক – গতকাল</p></div>
+</section>
+
+<section id="learn" class="view"><h2>ধারণা বনাম তথ্য</h2><div class="chips" id="lcats"></div><div id="myths"></div></section>
+
+<section id="shop" class="view">
+  <div class="row sp"><h2>নবজাতকের বাজার</h2><button class="btn alt" id="cartb"><i data-ic="cart"></i><span id="cc">০</span></button></div>
+  <div class="chips" id="cats"></div><div class="grid" id="prods"></div>
+</section>
+
+<section id="well" class="view">
+  <h2>মানসিক সুস্থতা</h2>
+  <div class="card"><h3>আজ কেমন লাগছে?</h3><div class="mood" id="mood"></div><p class="mut" id="moodmsg" style="margin-top:8px">একটি বেছে নিন</p></div>
+  <div class="card row sp"><div><h3>ঐচ্ছিক স্ক্রিনিং</h3><p class="mut">৪টি প্রশ্ন</p></div><button class="btn alt" id="scr">শুরু করুন</button></div>
+  <h3 class="sh">থেরাপিস্ট</h3><div id="thlist"></div>
+  <div class="card row sp"><h3>এখনই কথা বলুন</h3><a class="btn" href="tel:999">৯৯৯</a></div>
+</section>
+
+<section id="cl-list" class="view"></section>
+<section id="cl-pt" class="view"></section>
+<section id="cl-note" class="view"></section>
+
+</main>
+<div class="toast" id="toast"></div>
+<div class="sheet" id="sheet"><div id="sheetc"></div></div>
+<nav class="np">
+  <button data-go="home" class="on"><i data-ic="home"></i>হোম</button>
+  <button data-go="learn"><i data-ic="book"></i>শিক্ষা</button>
+  <button data-go="sos" class="sosb"><span>SOS</span></button>
+  <button data-go="rec"><i data-ic="file"></i>রেকর্ড</button>
+  <button data-go="shop"><i data-ic="bag"></i>বাজার</button>
+</nav>
+<nav class="nc">
+  <button data-go="cl-list" class="on"><i data-ic="users"></i>রোগী</button>
+  <button data-go="cl-note"><i data-ic="pen"></i>নোট</button>
+</nav>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
