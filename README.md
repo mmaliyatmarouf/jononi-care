@@ -1,4 +1,4 @@
-# জননী Care (Janani Care)
+# জননী Care (jononi-care)
 AI assisted Maternal and Newborn Health Optimizer 
 Built for Aethermind 2026 – The National Innovation Challenge (BRAC University Computer Club).
 Category: Medical & Healthcare
