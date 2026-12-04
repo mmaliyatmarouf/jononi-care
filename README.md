@@ -37,6 +37,7 @@ Clinician view (toggle চিকিৎসক at the top)
 Use the বাং / EN toggle to switch language.
 
 Runs locally.
+
 git clone [https://github.com/mmaliyatmarouf/jononi-care.git]
 
 cd [jononi-care]
@@ -65,11 +66,10 @@ Name:  Cheledhora
 
 University: BRAC University	(all members)
 
-Name                     Role
-1. Maliha Ferdaws        leader
-2. Maliyat Binte Marouf  member
-3. Rasmiya Rahman Toni   member
-4. Arnab Saha            member
+1. Maliha Ferdaws        (leader)
+2. Maliyat Binte Marouf  (member)
+3. Rasmiya Rahman Toni   (member)
+4. Arnab Saha            (member)
 
 
 # License
