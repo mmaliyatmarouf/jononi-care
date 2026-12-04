@@ -67,9 +67,9 @@ Name:  Cheledhora
 University: BRAC University	(all members)
 
 1. Maliha Ferdaws        (leader)
-2. Maliyat Binte Marouf  (member)
+2. Arnab Saha            (member)
 3. Rasmiya Rahman Toni   (member)
-4. Arnab Saha            (member)
+4.  Maliyat Binte Marouf (member)
 
 
 # License
