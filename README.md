@@ -93,7 +93,7 @@ mock/
 - **Canva:** used to create the exterior design for the page.
 
 **Images**
-- Logo / images: 
+- Logo / images: made by Arnab Saha using Canva
 
 **Outside APIs, libraries and open-source tools**
 - **Google Fonts** (DM Sans, Hind Siliguri, Noto Serif Bengali, SIL Open Font License) are loaded from Google's servers.
