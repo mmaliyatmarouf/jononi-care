@@ -5,7 +5,7 @@ AI assisted Maternal and Newborn Health Optimizer
 Built for **Aethermind 2026 – The National Innovation Challenge** (BRAC University Computer Club).
 
 - **Category:** Medical & Healthcare
-- **SDG alignment:** Target 3.1 (reduce maternal mortality), supporting Target 3.2 (end preventable newborn deaths)
+- **SDG alignment:** Target 3.7, supporting Target 3.1, 3.2
 - **Live prototype:** https://mmaliyatmarouf.github.io/jononi-care/
 - **Repository:** https://github.com/mmaliyatmarouf/jononi-care
 
@@ -93,7 +93,7 @@ mock/
 - **Canva:** used to create the exterior design for the page.
 
 **Images**
-- Logo / images: <WRITE HERE: who made the logo, and whether it is AI-generated. Any image or video made fully by AI must carry a clear label or watermark.>
+- Logo / images: 
 
 **Outside APIs, libraries and open-source tools**
 - **Google Fonts** (DM Sans, Hind Siliguri, Noto Serif Bengali, SIL Open Font License) are loaded from Google's servers.
